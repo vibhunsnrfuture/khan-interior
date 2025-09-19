@@ -36,7 +36,7 @@ export default function ContactUsPage() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    const businessPhoneNumber = '+918108019199';
+    const businessPhoneNumber = '+919651672003';
 
     const fullMessage = `Hello Flourish Design's,
 
@@ -58,22 +58,22 @@ Looking forward to your response. Thank you!`;
   };
 
   return (
-    <main className="min-h-screen bg-black text-white px-6 py-8">
+    <main className="min-h-screen bg-[#f8fafc] text-[#0f172a] px-6 py-8">
       <section className="max-w-6xl mx-auto text-left mb-14 fade-up opacity-0 translate-y-6 transition-all duration-700">
-        <h1 className="text-3xl md:text-4xl font-bold mb-6 bg-gradient-to-r from-[#FFD700] to-white bg-clip-text text-transparent animate-pulse">
+        <h1 className="text-3xl md:text-4xl font-bold mb-6 bg-gradient-to-r from-[#1d4ed8] to-[#0ea5e9] bg-clip-text text-transparent animate-pulse">
           Contact Us
         </h1>
-        <p className="text-gray-300 max-w-2xl">
+        <p className="text-[#334155] max-w-2xl">
           We are always happy to hear from you. Whether you are redesigning your dream home, seeking expert interior advice, or exploring custom space solutions — Flourish Design is here to help you bring your vision to life.
         </p>
-        <p className="text-gray-400 mt-4 max-w-3xl">
+        <p className="text-[#64748b] mt-4 max-w-3xl">
           Fill out the form below or reach out directly. Our team will get back to you with honest answers and real guidance — no pushy
           sales talk, just clear support to help you move forward with confidence.
         </p>
       </section>
 
       <form onSubmit={handleSubmit}>
-        <section className="max-w-6xl mx-auto bg-[#111111] border border-[#2f2f2f] rounded-2xl p-12 md:p-16 space-y-8 fade-up opacity-0 translate-y-6 transition-all duration-700">
+        <section className="max-w-6xl mx-auto bg-[#ffffff] border border-[#e5e7eb] rounded-2xl p-12 md:p-16 space-y-8 fade-up opacity-0 translate-y-6 transition-all duration-700">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <FormField label="First Name" name="firstName" value={form.firstName} onChange={handleChange} />
             <FormField label="Last Name" name="lastName" value={form.lastName} onChange={handleChange} />
@@ -88,12 +88,14 @@ Looking forward to your response. Thank you!`;
                 name="inquiry"
                 value={form.inquiry}
                 onChange={handleChange}
-                className="w-full px-5 py-3 rounded-lg bg-black border border-gray-600 text-white focus:ring-1 focus:ring-[#FFD700] transition"
+                className="w-full px-5 py-3 rounded-lg bg-white border border-[#e5e7eb] text-[#0f172a] focus:ring-1 focus:ring-[#60A5FA] transition"
                 required
               >
                 <option value="">Select Inquiry Type</option>
                 <option>Design</option>
                 <option>Design & Build</option>
+                <option>Repair & Maintenance</option>
+                <option>Other</option>
               </select>
             </div>
           </div>
@@ -106,20 +108,20 @@ Looking forward to your response. Thank you!`;
               onChange={handleChange}
               rows={5}
               placeholder="Enter your Message here.."
-              className="w-full px-5 py-3 rounded-lg bg-black border border-gray-600 text-white resize-none focus:ring-1 focus:ring-[#FFD700] transition"
+              className="w-full px-5 py-3 rounded-lg bg-white border border-[#e5e7eb] text-[#0f172a] resize-none focus:ring-1 focus:ring-[#60A5FA] transition"
               required
             />
           </div>
 
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mt-4">
-            <label className="flex items-center gap-2 text-gray-400 text-base">
-              <input type="checkbox" required className="accent-[#FFD700] scale-110" />
-              I agree with <a href="#" className="text-white underline">Terms of Use</a> and <a href="#" className="text-white underline">Privacy Policy</a>
+            <label className="flex items-center gap-2 text-[#64748b] text-base">
+              <input type="checkbox" required className="accent-[#1d4ed8] scale-110" />
+              I agree with <a href="#" className="text-[#1d4ed8] underline">Terms of Use</a> and <a href="#" className="text-[#1d4ed8] underline">Privacy Policy</a>
             </label>
 
             <button
               type="submit"
-              className="bg-[#FFD700] hover:bg-white text-black text-base font-semibold px-8 py-3 rounded-lg transition shadow hover:shadow-yellow-500/50"
+              className="bg-[#1d4ed8] hover:bg-[#0ea5e9] text-white text-base font-semibold px-8 py-3 rounded-lg transition shadow hover:shadow-blue-400/40"
             >
               Send via WhatsApp
             </button>
@@ -155,7 +157,7 @@ function FormField({ label, name, value, onChange, type = 'text' }: FormFieldPro
         value={value}
         onChange={onChange}
         placeholder={`Enter ${label}`}
-        className="w-full px-5 py-3 rounded-lg bg-black border border-gray-600 text-white focus:ring-1 focus:ring-[#FFD700] transition"
+        className="w-full px-5 py-3 rounded-lg bg-white border border-[#e5e7eb] text-[#0f172a] focus:ring-1 focus:ring-[#60A5FA] transition"
         required
       />
     </div>

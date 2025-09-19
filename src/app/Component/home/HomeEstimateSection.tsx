@@ -35,15 +35,15 @@ export default function HomeEstimateSection() {
   }, []);
 
   return (
-    <section className="bg-black py-20 px-4 md:px-10">
+    <section className="bg-[#f8fafc] py-20 px-4 md:px-10">
       <div className="text-center mb-12">
-        <h2 className="text-3xl md:text-4xl font-bold text-white">
+        <h2 className="text-3xl md:text-4xl font-bold text-[#0f172a]">
           Get the estimate for your{' '}
-          <span className="bg-gradient-to-r from-[#FFD700] to-white text-transparent bg-clip-text transition-all duration-500 animate-pulse">
+          <span className="bg-gradient-to-r from-[#1d4ed8] to-[#0ea5e9] text-transparent bg-clip-text transition-all duration-500 animate-pulse">
             {changingWords[activeWordIndex]}
           </span>
         </h2>
-        <p className="text-gray-300 mt-2 text-base">
+        <p className="mt-2 text-base text-[#334155]">
           Calculate the approximate cost of doing up your home interiors
         </p>
       </div>
@@ -52,7 +52,7 @@ export default function HomeEstimateSection() {
         {estimateOptions.map((option, index) => (
           <div
             key={index}
-            className="bg-[#121212] border border-[#FFD70033] rounded-2xl p-6 flex flex-col justify-between hover:shadow-[0_0_25px_#FFD70066] transition duration-300 group"
+            className="bg-[#ffffff] border border-[#e2e8f0] rounded-2xl p-6 flex flex-col justify-between hover:shadow-[0_0_25px_#60A5FA66] transition duration-300 group"
           >
             <div>
               <Image
@@ -62,15 +62,15 @@ export default function HomeEstimateSection() {
                 height={50}
                 className="mb-4"
               />
-              <h3 className="text-lg font-semibold text-white group-hover:text-[#FFD700] transition">
+              <h3 className="text-lg font-semibold text-[#0f172a] group-hover:text-[#1d4ed8] transition">
                 {option.title}
               </h3>
-              <p className="text-sm text-gray-400 mt-2">{option.description}</p>
+              <p className="text-sm text-[#64748b] mt-2">{option.description}</p>
             </div>
 
             {/* ✅ Link to Contact Page */}
             <Link href="/contactus" className="mt-6">
-              <button className="w-full bg-gradient-to-r from-[#FFD700] to-[#d4af37] hover:brightness-110 text-black font-bold py-2 rounded-full transition text-sm">
+              <button className="w-full bg-gradient-to-r from-[#1d4ed8] to-[#0ea5e9] hover:brightness-110 text-white font-bold py-2 rounded-full transition text-sm">
                 Estimate &nbsp; →
               </button>
             </Link>

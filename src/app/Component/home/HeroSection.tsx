@@ -5,9 +5,9 @@ import Link from 'next/link';
 import { useEffect, useState } from 'react';
 
 const backgroundImages = [
-  '/home/landing1.png',
-  '/home/falseceling.png',
-  '/home/livingroom.png',
+  '/home/hero1.png',
+  '/home/hero.png',
+  '/home/hero3.png',
 ];
 
 export default function HeroSection() {
@@ -33,9 +33,9 @@ export default function HeroSection() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    const businessPhoneNumber = '+918108019199';
+    const businessPhoneNumber = '+919651672003';
 
-    const message = `Hello Flourish Design's,
+    const message = `Hello Anya Interior Design's,
 
 I'm interested in your interior design services. Here are my details:
 
@@ -55,7 +55,7 @@ Looking forward to your response. Thank you!`;
   };
 
   return (
-    <section className="bg-black w-full min-h-screen overflow-hidden z-0">
+    <section className="bg-[#f8fafc] w-full min-h-screen overflow-hidden z-0">
       {/* Background Image Slider */}
       <div className="absolute inset-0 transition-opacity duration-1000">
         {backgroundImages.map((src, i) => (
@@ -70,33 +70,35 @@ Looking forward to your response. Thank you!`;
             }`}
           />
         ))}
-        <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/50 to-transparent" />
+        {/* Light overlay for readability on images */}
+        <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/50 to-transparent" />
       </div>
 
       {/* Content & Form */}
       <div className="relative z-10 flex flex-col md:flex-row justify-between items-start px-6 md:px-16 pt-36 md:pt-40 pb-16 gap-10">
         {/* Left Text */}
         <div className="max-w-4xl md:w-1/2">
-         <h1 className="text-3xl md:text-5xl font-extrabold bg-gradient-to-r from-[#FFD700] to-white text-transparent bg-clip-text mb-6 leading-snug animate-pulse">
-          Designing spaces that reflect your lifestyle and elevate everyday living.
-        </h1>
-      <p className="text-white/90 max-w-2xl text-left mb-8">
-      We craft elegant and functional interiors that turn your vision into reality. From cozy homes to modern workspaces, our designs are tailored to match your style, needs, and comfort.
-      </p>
+          <h1 className="text-3xl md:text-5xl font-extrabold bg-gradient-to-r from-white to-[#0ea5e9] text-transparent bg-clip-text mb-6 leading-snug animate-pulse">
+            Designing spaces that reflect your lifestyle and elevate everyday living.
+          </h1>
+          <p className="text-white max-w-2xl text-left mb-8">
+            We craft elegant and functional interiors that turn your vision into reality. From cozy homes to modern workspaces, our designs are tailored to match your style, needs, and comfort.
+          </p>
 
-     <Link href="/contactus">
-     <button className="bg-gradient-to-r from-[#FFD700] to-[#d4af37] text-black font-semibold px-6 py-3 rounded-full transition hover:scale-105">
-      BOOK FREE CONSULTATION
-    </button>
-    </Link>
-     </div>
+          <Link href="/contactus">
+            <button className="bg-gradient-to-r from-[#1d4ed8] to-[#0ea5e9] text-white font-semibold px-6 py-3 rounded-full transition hover:scale-105">
+              BOOK FREE CONSULTATION
+            </button>
+          </Link>
+        </div>
+
         {/* WhatsApp Form */}
         <div className="w-full md:w-[350px] md:ml-[-20px]">
           <form
             onSubmit={handleSubmit}
-            className="bg-black/70 backdrop-blur-lg p-6 rounded-xl shadow-xl w-full text-sm space-y-4 border border-[#FFD700]"
+            className="bg-white/80 backdrop-blur-lg p-6 rounded-xl shadow-xl w-full text-sm space-y-4 border border-[#60A5FA]"
           >
-            <h2 className="text-xl font-semibold text-white mb-2">Get in Touch</h2>
+            <h2 className="text-xl font-semibold text-[#0f172a] mb-2">Get in Touch</h2>
 
             <input
               type="text"
@@ -104,7 +106,7 @@ Looking forward to your response. Thank you!`;
               value={form.name}
               onChange={handleChange}
               placeholder="Full Name"
-              className="w-full bg-transparent border border-[#FFD700] text-white px-4 py-2 rounded outline-none focus:ring-1 focus:ring-[#FFD700]"
+              className="w-full bg-transparent border border-[#60A5FA] text-[#0f172a] px-4 py-2 rounded outline-none focus:ring-1 focus:ring-[#60A5FA]"
               required
             />
 
@@ -114,7 +116,7 @@ Looking forward to your response. Thank you!`;
               value={form.email}
               onChange={handleChange}
               placeholder="Email"
-              className="w-full bg-transparent border border-[#FFD700] text-white px-4 py-2 rounded outline-none focus:ring-1 focus:ring-[#FFD700]"
+              className="w-full bg-transparent border border-[#60A5FA] text-[#0f172a] px-4 py-2 rounded outline-none focus:ring-1 focus:ring-[#60A5FA]"
               required
             />
 
@@ -124,7 +126,7 @@ Looking forward to your response. Thank you!`;
               value={form.phone}
               onChange={handleChange}
               placeholder="Mobile Number"
-              className="w-full bg-transparent border border-[#FFD700] text-white px-4 py-2 rounded outline-none focus:ring-1 focus:ring-[#FFD700]"
+              className="w-full bg-transparent border border-[#60A5FA] text-[#0f172a] px-4 py-2 rounded outline-none focus:ring-1 focus:ring-[#60A5FA]"
               required
             />
 
@@ -132,12 +134,15 @@ Looking forward to your response. Thank you!`;
               name="inquiry"
               value={form.inquiry}
               onChange={handleChange}
-              className="w-full bg-transparent border border-[#FFD700] text-white px-4 py-2 rounded outline-none focus:ring-1 focus:ring-[#FFD700]"
+              className="w-full bg-transparent border border-[#60A5FA] text-[#0f172a] px-4 py-2 rounded outline-none focus:ring-1 focus:ring-[#60A5FA]"
               required
             >
               <option value="">Looking For</option>
               <option value="Design" className="text-black bg-white">Design</option>
               <option value="Design & Build" className="text-black bg-white">Design & Build</option>
+              <option value="Design & Build" className="text-black bg-white">Repair & Maintenance</option>
+              <option value="Design & Build" className="text-black bg-white">Other</option>
+
             </select>
 
             <textarea
@@ -146,13 +151,13 @@ Looking forward to your response. Thank you!`;
               onChange={handleChange}
               placeholder="Message"
               rows={3}
-              className="w-full bg-transparent border border-[#FFD700] text-white px-4 py-2 rounded outline-none focus:ring-1 focus:ring-[#FFD700]"
+              className="w-full bg-transparent border border-[#60A5FA] text-[#0f172a] px-4 py-2 rounded outline-none focus:ring-1 focus:ring-[#60A5FA]"
               required
             ></textarea>
 
             <button
               type="submit"
-              className="w-full bg-gradient-to-r from-[#FFD700] to-[#d4af37] text-black py-2 px-4 rounded font-semibold transition hover:scale-105"
+              className="w-full bg-gradient-to-r from-[#1d4ed8] to-[#0ea5e9] text-white py-2 px-4 rounded font-semibold transition hover:scale-105"
             >
               Submit via WhatsApp
             </button>
