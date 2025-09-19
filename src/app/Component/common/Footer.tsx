@@ -9,7 +9,7 @@ const BRAND = {
   logo: '/logo4K.png',
   email: 'rohitanya385@gmail.com',
   phone: '+919651672003',
-  address: '• Delhi • Noida, India',
+  address: 'H no 267 gali no 2 nainik vihar makanpur colony Pawan vihar khora colony near by shiv Hanuman mandir sec-62 Noida India',
 };
 
 export default function Footer() {
@@ -38,7 +38,7 @@ export default function Footer() {
           <ul className="space-y-2 text-sm">
             <li><Link href="/" className="hover:underline">Home</Link></li>
             <li><Link href="/design" className="hover:underline">Design</Link></li>
-            <li><Link href="/interior" className="hover:underline">Interior</Link></li>
+            <li><Link href="/service" className="hover:underline">Services</Link></li>
             <li><Link href="/aboutus" className="hover:underline">About Us</Link></li>
             <li><Link href="/contactus" className="hover:underline">Contact Us</Link></li>
           </ul>
