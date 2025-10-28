@@ -6,28 +6,30 @@ import { Star, Users, GraduationCap, LifeBuoy } from 'lucide-react';
 
 export default function AboutUsPage() {
   return (
-    <main className="min-h-screen bg-[#f8fafc] text-[#0f172a] py-10 px-6 space-y-24">
+    <main className="min-h-screen bg-gradient-to-b from-[#0b0b0b] to-[#1a1a1a] text-white py-10 px-6 space-y-24">
       {/* About Section */}
       <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-10 mb-20 px-6">
         <div className="flex-1 animate-fade-in-up">
-          <h1 className="text-3xl md:text-4xl font-bold mb-6 bg-gradient-to-r from-[#1d4ed8] to-[#0ea5e9] bg-clip-text text-transparent animate-pulse">
-            About Anya Interior Designs
+          <h1 className="text-3xl md:text-4xl font-bold mb-6 bg-gradient-to-r from-white to-[#d4af37] bg-clip-text text-transparent animate-pulse">
+            About Khan Interior Designs
           </h1>
-          <p className="mb-6 text-lg leading-relaxed text-[#334155]">
-            At <span className="font-semibold">Anya Interior Designs</span>, we believe a house
-            becomes a home when it reflects your lifestyle, aspirations, and personality.
-            <br /><br />
-            Based in <span className="font-semibold">Mumbai, Thane, and Navi Mumbai</span>, we’re a
-            full-service interior studio transforming everyday spaces into warm, functional, and
-            elegant environments you’ll love to live in.
+          <p className="mb-6 text-lg leading-relaxed text-slate-300">
+            At <span className="font-semibold text-[#d4af37]">Khan Interior Designs</span>, we
+            believe a home should not just look beautiful — it should feel personal, functional, and
+            timeless.
+            <br />
+            <br />
+            Based in <span className="font-semibold text-[#d4af37]">Noida, Delhi NCR</span>, we are
+            a full-service interior studio transforming everyday spaces into warm, elegant, and
+            luxurious environments tailored to your lifestyle and aspirations.
           </p>
         </div>
 
         <div className="flex-1 max-w-md w-full animate-fade-in-up">
-          <div className="rounded-xl overflow-hidden border-4 border-[#60A5FA] shadow-lg">
+          <div className="rounded-xl overflow-hidden border-4 border-[#d4af37] shadow-lg hover:shadow-[0_0_30px_#d4af3766] transition">
             <Image
               src="/tumbnailaboutus.png"
-              alt="Anya Interior Designs — Project Showcase"
+              alt="Khan Interior Designs — Project Showcase"
               width={500}
               height={300}
               className="w-full h-auto object-cover"
@@ -39,47 +41,54 @@ export default function AboutUsPage() {
 
       {/* Why Choose Us */}
       <section className="max-w-7xl mx-auto text-left px-4">
-        <h2 className="text-3xl md:text-4xl font-bold mb-6 bg-gradient-to-r from-[#1d4ed8] to-[#0ea5e9] bg-clip-text text-transparent animate-pulse">
-          Why Choose Anya Interior Designs
+        <h2 className="text-3xl md:text-4xl font-bold mb-6 bg-gradient-to-r from-white to-[#d4af37] bg-clip-text text-transparent animate-pulse">
+          Why Choose Khan Interior Designs
         </h2>
-        <p className="text-[#334155] mb-10 max-w-3xl text-left animate-fade-in-up">
-          Interior design isn’t just about beautifying rooms—it’s about creating environments that
-          elevate your lifestyle and make every moment meaningful.
+        <p className="text-slate-300 mb-10 max-w-3xl text-left animate-fade-in-up">
+          Interior design is more than aesthetics — it’s about creating experiences, emotions, and
+          comfort through thoughtful design and craftsmanship.
         </p>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 bg-[#ffffff] rounded-xl p-6 md:p-10 border border-[#e5e7eb] shadow-xl animate-fade-in-up">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 bg-[#111111]/80 rounded-xl p-6 md:p-10 border border-[#d4af37]/40 shadow-xl animate-fade-in-up">
           <div className="flex gap-4">
-            <Star className="text-[#1d4ed8]" size={32} />
+            <Star className="text-[#d4af37]" size={32} />
             <div>
-              <h3 className="text-xl font-semibold mb-1">Bespoke Creations</h3>
-              <p className="text-[#64748b] text-sm">
-                Every home is unique. We tailor layouts, materials, and finishes to your taste and routine.
+              <h3 className="text-xl font-semibold mb-1 text-[#d4af37]">Bespoke Creations</h3>
+              <p className="text-slate-300 text-sm">
+                Every project is custom-designed — from layouts to finishes — to suit your vision,
+                preferences, and lifestyle.
               </p>
             </div>
           </div>
+
           <div className="flex gap-4">
-            <GraduationCap className="text-[#1d4ed8]" size={32} />
+            <GraduationCap className="text-[#d4af37]" size={32} />
             <div>
-              <h3 className="text-xl font-semibold mb-1">Expert Designers</h3>
-              <p className="text-[#64748b] text-sm">
-                A seasoned team of interior architects and designers—global sensibilities, local know-how.
+              <h3 className="text-xl font-semibold mb-1 text-[#d4af37]">Expert Designers</h3>
+              <p className="text-slate-300 text-sm">
+                Our team combines creative artistry with technical precision to deliver timeless,
+                luxurious interiors.
               </p>
             </div>
           </div>
+
           <div className="flex gap-4">
-            <Users className="text-[#1d4ed8]" size={32} />
+            <Users className="text-[#d4af37]" size={32} />
             <div>
-              <h3 className="text-xl font-semibold mb-1">Client-Centric Process</h3>
-              <p className="text-[#64748b] text-sm">
-                From discovery to handover, we keep your comfort, clarity, and timelines at the center.
+              <h3 className="text-xl font-semibold mb-1 text-[#d4af37]">Client-Centric Approach</h3>
+              <p className="text-slate-300 text-sm">
+                From initial consultation to completion, we prioritize transparency, comfort, and
+                your satisfaction.
               </p>
             </div>
           </div>
+
           <div className="flex gap-4">
-            <LifeBuoy className="text-[#1d4ed8]" size={32} />
+            <LifeBuoy className="text-[#d4af37]" size={32} />
             <div>
-              <h3 className="text-xl font-semibold mb-1">Aftercare Support</h3>
-              <p className="text-[#64748b] text-sm">
-                Post-completion assistance to ensure everything continues to look and work perfectly.
+              <h3 className="text-xl font-semibold mb-1 text-[#d4af37]">Aftercare Support</h3>
+              <p className="text-slate-300 text-sm">
+                Our relationship doesn’t end at project delivery — we offer maintenance and styling
+                support for lasting beauty.
               </p>
             </div>
           </div>
@@ -88,30 +97,37 @@ export default function AboutUsPage() {
 
       {/* Achievements */}
       <section className="max-w-7xl mx-auto text-left px-4">
-        <h2 className="text-3xl md:text-4xl font-bold mb-6 bg-gradient-to-r from-[#1d4ed8] to-[#0ea5e9] bg-clip-text text-transparent animate-pulse">
+        <h2 className="text-3xl md:text-4xl font-bold mb-6 bg-gradient-to-r from-white to-[#d4af37] bg-clip-text text-transparent animate-pulse">
           Our Journey
         </h2>
-        <p className="text-[#334155] mb-10 max-w-3xl text-left animate-fade-in-up">
-          What started as a passion has grown into a sought-after studio known for quality,
-          reliability, and design that tells your story.
+        <p className="text-slate-300 mb-10 max-w-3xl text-left animate-fade-in-up">
+          What began as a small design studio has evolved into a trusted name in modern luxury
+          interiors — crafting spaces that inspire and endure.
         </p>
+
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-left animate-fade-in-up">
-          <div className="bg-[#ffffff] border border-[#e5e7eb] rounded-xl p-6 shadow-lg">
-            <h3 className="text-xl font-semibold mb-2">100+ Projects Completed</h3>
-            <p className="text-[#64748b] text-sm">
-              From cozy apartments to commercial showrooms—transformed with precision and care.
+          <div className="bg-[#111111]/80 border border-[#d4af37]/40 rounded-xl p-6 shadow-lg hover:shadow-[0_0_25px_#d4af3766] transition">
+            <h3 className="text-xl font-semibold mb-2 text-[#d4af37]">
+              150+ Projects Completed
+            </h3>
+            <p className="text-slate-300 text-sm">
+              From premium residences to boutique offices — every design reflects excellence and
+              personality.
             </p>
           </div>
-          <div className="bg-[#ffffff] border border-[#e5e7eb] rounded-xl p-6 shadow-lg">
-            <h3 className="text-xl font-semibold mb-2">5+ Years of Craft</h3>
-            <p className="text-[#64748b] text-sm">
-              Consistent excellence with evolving techniques, materials, and technology.
+
+          <div className="bg-[#111111]/80 border border-[#d4af37]/40 rounded-xl p-6 shadow-lg hover:shadow-[0_0_25px_#d4af3766] transition">
+            <h3 className="text-xl font-semibold mb-2 text-[#d4af37]">7+ Years of Experience</h3>
+            <p className="text-slate-300 text-sm">
+              Delivering elegant interiors with craftsmanship, innovation, and an eye for detail.
             </p>
           </div>
-          <div className="bg-[#ffffff] border border-[#e5e7eb] rounded-xl p-6 shadow-lg">
-            <h3 className="text-xl font-semibold mb-2">Trusted by Clients</h3>
-            <p className="text-[#64748b] text-sm">
-              A large share of work comes from referrals—proof of the trust our clients place in us.
+
+          <div className="bg-[#111111]/80 border border-[#d4af37]/40 rounded-xl p-6 shadow-lg hover:shadow-[0_0_25px_#d4af3766] transition">
+            <h3 className="text-xl font-semibold mb-2 text-[#d4af37]">Trusted by Clients</h3>
+            <p className="text-slate-300 text-sm">
+              Our success is built on word-of-mouth and lasting client relationships grounded in
+              trust and quality.
             </p>
           </div>
         </div>

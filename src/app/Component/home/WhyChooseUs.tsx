@@ -5,8 +5,8 @@ import Image from 'next/image';
 const reasons = [
   { icon: '/icons/image copy 3.png', title: 'Budget-Friendly' },
   { icon: '/icons/image copy 4.png', title: '10+ In-House Designers' },
-  { icon: '/icons/image.png', title: '100+ Homes Delivered' },
-  { icon: '/icons/image copy 6.png', title: '20 Cities' },
+  { icon: '/icons/image.png', title: '50+ Homes Delivered' },
+  { icon: '/icons/image copy 6.png', title: '10 Cities' },
   { icon: '/icons/image copy 7.png', title: 'Early Delivery' },
   { icon: '/icons/image copy 8.png', title: 'No Hidden Costs' },
   { icon: '/icons/image copy 9.png', title: 'Flat 10 Year Warranty' },

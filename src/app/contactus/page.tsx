@@ -36,11 +36,11 @@ export default function ContactUsPage() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    const businessPhoneNumber = '+919651672003';
+    const businessPhoneNumber = '+917819004337';
 
-    const fullMessage = `Hello Flourish Design's,
+    const fullMessage = `Hello Khan Interior Design's,
 
-I'm interested in your interior designs services. Here are my details:
+I'm interested in your interior design services. Here are my details:
 
 Name: ${form.firstName} ${form.lastName}
 Phone: ${form.phone}
@@ -58,70 +58,102 @@ Looking forward to your response. Thank you!`;
   };
 
   return (
-    <main className="min-h-screen bg-[#f8fafc] text-[#0f172a] px-6 py-8">
+    <main className="min-h-screen bg-gradient-to-b from-[#0b0b0b] to-[#1a1a1a] text-white px-6 py-8">
       <section className="max-w-6xl mx-auto text-left mb-14 fade-up opacity-0 translate-y-6 transition-all duration-700">
-        <h1 className="text-3xl md:text-4xl font-bold mb-6 bg-gradient-to-r from-[#1d4ed8] to-[#0ea5e9] bg-clip-text text-transparent animate-pulse">
+        <h1 className="text-3xl md:text-4xl font-bold mb-6 bg-gradient-to-r from-white to-[#d4af37] bg-clip-text text-transparent animate-pulse">
           Contact Us
         </h1>
-        <p className="text-[#334155] max-w-2xl">
-          We are always happy to hear from you. Whether you are redesigning your dream home, seeking expert interior advice, or exploring custom space solutions — Flourish Design is here to help you bring your vision to life.
+        <p className="text-slate-300 max-w-2xl">
+          We would love to hear from you. Whether you’re building your dream home, renovating a
+          space, or seeking professional interior advice —{' '}
+          <span className="text-[#d4af37] font-semibold">Khan Interior Designs</span> is here to
+          bring your imagination to life.
         </p>
-        <p className="text-[#64748b] mt-4 max-w-3xl">
-          Fill out the form below or reach out directly. Our team will get back to you with honest answers and real guidance — no pushy
-          sales talk, just clear support to help you move forward with confidence.
+        <p className="text-slate-400 mt-4 max-w-3xl">
+          Fill out the form below or contact us directly. Our team will respond promptly with honest
+          suggestions and practical design solutions — no sales pitch, just genuine support.
         </p>
       </section>
 
       <form onSubmit={handleSubmit}>
-        <section className="max-w-6xl mx-auto bg-[#ffffff] border border-[#e5e7eb] rounded-2xl p-12 md:p-16 space-y-8 fade-up opacity-0 translate-y-6 transition-all duration-700">
+        <section className="max-w-6xl mx-auto bg-[#111111]/80 border border-[#d4af37]/40 rounded-2xl p-12 md:p-16 space-y-8 fade-up opacity-0 translate-y-6 transition-all duration-700 shadow-[0_0_25px_#d4af3722]">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <FormField label="First Name" name="firstName" value={form.firstName} onChange={handleChange} />
-            <FormField label="Last Name" name="lastName" value={form.lastName} onChange={handleChange} />
-            <FormField label="Email" name="email" type="email" value={form.email} onChange={handleChange} />
+            <FormField
+              label="First Name"
+              name="firstName"
+              value={form.firstName}
+              onChange={handleChange}
+            />
+            <FormField
+              label="Last Name"
+              name="lastName"
+              value={form.lastName}
+              onChange={handleChange}
+            />
+            <FormField
+              label="Email"
+              name="email"
+              type="email"
+              value={form.email}
+              onChange={handleChange}
+            />
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <FormField label="Phone" name="phone" type="tel" value={form.phone} onChange={handleChange} />
+            <FormField
+              label="Phone"
+              name="phone"
+              type="tel"
+              value={form.phone}
+              onChange={handleChange}
+            />
             <div>
-              <label className="block mb-1 text-base">Inquiry Type</label>
+              <label className="block mb-1 text-base text-[#d4af37]">Inquiry Type</label>
               <select
                 name="inquiry"
                 value={form.inquiry}
                 onChange={handleChange}
-                className="w-full px-5 py-3 rounded-lg bg-white border border-[#e5e7eb] text-[#0f172a] focus:ring-1 focus:ring-[#60A5FA] transition"
+                className="w-full px-5 py-3 rounded-lg bg-transparent border border-[#d4af37] text-white focus:ring-1 focus:ring-[#d4af37] transition"
                 required
               >
                 <option value="">Select Inquiry Type</option>
-                <option>Design</option>
-                <option>Design & Build</option>
-                <option>Repair & Maintenance</option>
-                <option>Other</option>
+                <option className="text-black">Design</option>
+                <option className="text-black">Design & Build</option>
+                <option className="text-black">Repair & Maintenance</option>
+                <option className="text-black">Other</option>
               </select>
             </div>
           </div>
 
           <div>
-            <label className="block mb-1 text-base">Message</label>
+            <label className="block mb-1 text-base text-[#d4af37]">Message</label>
             <textarea
               name="message"
               value={form.message}
               onChange={handleChange}
               rows={5}
-              placeholder="Enter your Message here.."
-              className="w-full px-5 py-3 rounded-lg bg-white border border-[#e5e7eb] text-[#0f172a] resize-none focus:ring-1 focus:ring-[#60A5FA] transition"
+              placeholder="Enter your Message here..."
+              className="w-full px-5 py-3 rounded-lg bg-transparent border border-[#d4af37] text-white resize-none focus:ring-1 focus:ring-[#d4af37] transition"
               required
             />
           </div>
 
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mt-4">
-            <label className="flex items-center gap-2 text-[#64748b] text-base">
-              <input type="checkbox" required className="accent-[#1d4ed8] scale-110" />
-              I agree with <a href="#" className="text-[#1d4ed8] underline">Terms of Use</a> and <a href="#" className="text-[#1d4ed8] underline">Privacy Policy</a>
+            <label className="flex items-center gap-2 text-slate-400 text-base">
+              <input type="checkbox" required className="accent-[#d4af37] scale-110" />
+              I agree with{' '}
+              <a href="#" className="text-[#d4af37] underline">
+                Terms of Use
+              </a>{' '}
+              and{' '}
+              <a href="#" className="text-[#d4af37] underline">
+                Privacy Policy
+              </a>
             </label>
 
             <button
               type="submit"
-              className="bg-[#1d4ed8] hover:bg-[#0ea5e9] text-white text-base font-semibold px-8 py-3 rounded-lg transition shadow hover:shadow-blue-400/40"
+              className="bg-gradient-to-r from-[#b88a44] to-[#d4af37] hover:brightness-110 text-black text-base font-semibold px-8 py-3 rounded-lg transition shadow hover:shadow-[0_0_20px_#d4af3766]"
             >
               Send via WhatsApp
             </button>
@@ -129,7 +161,6 @@ Looking forward to your response. Thank you!`;
         </section>
       </form>
 
-      {/* Minimal animation style */}
       <style jsx>{`
         .fade-up {
           will-change: transform, opacity;
@@ -150,14 +181,14 @@ type FormFieldProps = {
 function FormField({ label, name, value, onChange, type = 'text' }: FormFieldProps) {
   return (
     <div>
-      <label className="block mb-1 text-base">{label}</label>
+      <label className="block mb-1 text-base text-[#d4af37]">{label}</label>
       <input
         type={type}
         name={name}
         value={value}
         onChange={onChange}
         placeholder={`Enter ${label}`}
-        className="w-full px-5 py-3 rounded-lg bg-white border border-[#e5e7eb] text-[#0f172a] focus:ring-1 focus:ring-[#60A5FA] transition"
+        className="w-full px-5 py-3 rounded-lg bg-transparent border border-[#d4af37] text-white focus:ring-1 focus:ring-[#d4af37] transition"
         required
       />
     </div>

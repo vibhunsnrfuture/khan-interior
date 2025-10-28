@@ -7,7 +7,7 @@ import { useEffect } from 'react';
 const inspirations = [
   { title: 'Living Room', image: '/home/livingroom.png' },
   { title: 'Master Bedroom', image: '/home/masterroom.png' },
-  { title: 'False Ceiling', image: '/home/falseceling.png' },
+  { title: 'False Ceiling', image: '/home/falsecelling.png' },
   { title: 'Modern Kitchen', image: '/home/modern kitchen.png' },
   { title: 'Study Room', image: '/home/studyroom.png' },
   { title: 'Dining Area', image: '/home/diningarea.png' },
@@ -32,22 +32,22 @@ export default function InspirationGrid() {
   }, []);
 
   return (
-    <section className="bg-[#f8fafc] py-20 px-4 sm:px-6 overflow-hidden">
+    <section className="bg-gradient-to-b from-[#0b0b0b] to-[#1a1a1a] py-20 px-4 sm:px-6 overflow-hidden">
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between mb-14 gap-4 sm:gap-3">
           <div>
-            <h2 className="text-3xl sm:text-4xl font-extrabold bg-gradient-to-r from-[#1d4ed8] to-[#0ea5e9] text-transparent bg-clip-text animate-pulse">
+            <h2 className="text-3xl sm:text-4xl font-extrabold bg-gradient-to-r from-white to-[#d4af37] text-transparent bg-clip-text animate-pulse">
               Inspiration for home interior designs
             </h2>
-            <p className="text-[#334155] text-sm mt-2 animate-fade-in">
+            <p className="text-slate-300 text-sm mt-2 animate-fade-in">
               Give your home a futuristic vibe with premium ideas curated just for you.
             </p>
           </div>
 
           {/* ✅ Link fixed here */}
           <Link href="/design">
-            <button className="text-[#1d4ed8] text-sm font-semibold hover:underline transition duration-300">
+            <button className="text-[#d4af37] text-sm font-semibold hover:underline transition duration-300">
               View All →
             </button>
           </Link>
@@ -58,7 +58,7 @@ export default function InspirationGrid() {
           {inspirations.map((item, index) => (
             <Link href="/design" key={index}>
               <div
-                className="fade-up opacity-0 translate-y-10 transition-all duration-700 ease-out delay-[index*100] group relative rounded-xl overflow-hidden bg-[#ffffff] border border-[#e5e7eb] shadow-xl hover:shadow-[0_0_25px_#60A5FA88] hover:-translate-y-3 transform cursor-pointer"
+                className="fade-up opacity-0 translate-y-10 transition-all duration-700 ease-out delay-[index*100] group relative rounded-xl overflow-hidden bg-[#111111]/80 border border-[#d4af37] shadow-xl hover:shadow-[0_0_25px_#d4af3766] hover:-translate-y-3 transform cursor-pointer"
               >
                 <div className="relative w-full h-60 overflow-hidden">
                   <Image
@@ -70,11 +70,11 @@ export default function InspirationGrid() {
                   {/* animated shine overlay */}
                   <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-1000 animate-shimmer z-10" />
                 </div>
-                <div className="p-4 text-sm font-semibold text-[#0f172a] group-hover:text-[#1d4ed8] transition-colors duration-300 z-20 relative">
+                <div className="p-4 text-sm font-semibold text-white group-hover:text-[#d4af37] transition-colors duration-300 z-20 relative">
                   {item.title}
                 </div>
                 {/* Animated glowing border */}
-                <div className="absolute inset-0 rounded-xl border-2 border-transparent group-hover:border-[#1d4ed8] group-hover:animate-borderGlow z-0"></div>
+                <div className="absolute inset-0 rounded-xl border-2 border-transparent group-hover:border-[#d4af37] group-hover:animate-borderGlow z-0"></div>
               </div>
             </Link>
           ))}
@@ -99,10 +99,10 @@ export default function InspirationGrid() {
 
         @keyframes borderGlow {
           0%, 100% {
-            box-shadow: 0 0 10px #60A5FA66, 0 0 20px #60A5FA33;
+            box-shadow: 0 0 10px #d4af3766, 0 0 20px #d4af3733;
           }
           50% {
-            box-shadow: 0 0 20px #60A5FAaa, 0 0 40px #60A5FA55;
+            box-shadow: 0 0 20px #d4af37aa, 0 0 40px #d4af3755;
           }
         }
 
